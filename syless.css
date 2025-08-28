@@ -1,0 +1,84 @@
+.linkler{
+  text-align: center;
+}
+h1{
+  text-align: center;
+  color: cadetblue;
+}
+  h3{
+
+      text-align: center;
+
+
+  }
+  .div1>h4
+  {
+  padding-left: 50px;
+  }
+ 
+  .div1
+  {
+    text-align: center;
+    background-color: bisque;
+    width: 250px;
+    height: 200px;
+    margin-left: auto;
+    margin-right: auto;
+    list-style-position: inside;
+    padding-right: 100px;
+  }
+  .linkler
+  {
+    margin: auto;
+    height: 50px;
+    padding-top: 40px;
+     width: 250px;
+  background-color: rgb(203, 178, 178);
+  }
+  .image1{
+    
+    position: absolute;
+    z-index: -1;
+    margin-left: 400px;
+    margin-top: 10px;
+    background-color: brown;
+  }
+  
+  .hepsi{
+    background-color: rgb(190, 129, 129);
+    position: absolute;
+    z-index: -1;
+    width: 100%;
+    height: 200%;
+    margin: auto;
+    text-align: center;
+    font-size: x-large;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+  }
+  .hakkımızda{
+      background-color: rgb(190, 129, 129);
+    
+    margin: auto;
+    text-align: center;
+    font-size: x-large;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+  }
+  .vizyonumuz{
+      background-color: rgb(225, 97, 97);
+ 
+    margin: auto;
+    text-align: center;
+    font-size: x-large;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+  }
+  .misyonumuz{
+      background-color: rgb(185, 59, 59);
+   
+    margin: auto;
+    text-align: center;
+    font-size: x-large;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+  }
